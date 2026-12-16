@@ -1,0 +1,54 @@
+{
+  "name": "BeatAPI PixVerse V7 Quickstart",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "When clicking Execute Workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "operation": "generate",
+        "model": "pixverse-v7",
+        "prompt": "The glass bottle from the reference image turns slowly on a stone pedestal, soft studio light, the camera orbits it.",
+        "referenceImageUrls": "https://cdn.beatapi.io/samples/smart-bottle.png",
+        "duration": 5,
+        "resolution": "720p",
+        "aspectRatio": "16:9",
+        "generateAudio": true,
+        "waitUntilDone": true
+      },
+      "id": "10000000-0000-4000-8000-000000000002",
+      "name": "BeatAPI PixVerse V7",
+      "type": "n8n-nodes-pixverse-v7.beatApiPixVerseV7",
+      "typeVersion": 1,
+      "position": [520, 300],
+      "credentials": {
+        "beatApiApi": {
+          "id": "REPLACE_WITH_YOUR_BEATAPI_CREDENTIAL_ID",
+          "name": "BeatAPI API"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Execute Workflow": {
+      "main": [
+        [
+          {
+            "node": "BeatAPI PixVerse V7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

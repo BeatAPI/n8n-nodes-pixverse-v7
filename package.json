@@ -1,0 +1,66 @@
+{
+  "name": "n8n-nodes-pixverse-v7",
+  "version": "1.0.0",
+  "description": "n8n community node and native HTTP workflow for PixVerse V7 API (pixverse-v7) via BeatAPI — 4–60s up to 2K reference-driven video with synced audio.",
+  "keywords": [
+    "pixverse-v7",
+    "pixverse-v7-api",
+    "pixverse-api",
+    "pixverse",
+    "ai-video",
+    "ai-video-generation",
+    "ai-video-generator",
+    "reference-to-video",
+    "image-to-video",
+    "video-to-video",
+    "audio-to-video",
+    "video-api",
+    "beatapi",
+    "n8n",
+    "n8n-nodes",
+    "n8n-community-node",
+    "n8n-community-node-package",
+    "workflow-automation"
+  ],
+  "license": "MIT",
+  "homepage": "https://docs.beatapi.io/api-reference/video-api/pixverse-v7",
+  "author": {
+    "name": "BeatAPI",
+    "email": "support@beatapi.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/n8n-nodes-pixverse-v7.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BeatAPI/n8n-nodes-pixverse-v7/issues"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').copyFileSync('nodes/BeatApiPixVerseV7/beatapi.svg','dist/nodes/BeatApiPixVerseV7/beatapi.svg')\"",
+    "test": "npm run build && node tests/verify-package.mjs && node --test tests/native-workflow.test.mjs"
+  },
+  "files": [
+    "dist",
+    "workflows",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BeatApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/BeatApiPixVerseV7/BeatApiPixVerseV7.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
