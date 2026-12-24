@@ -18,7 +18,7 @@
 
 - **Reference-Driven Multimodal Video:** Pass up to **30 `reference_images`** (free), **5 `reference_videos`** (MP4/MOV, combined length ≤ `duration` and ≤ 60s), and **5 `reference_audios`** (free). At least one reference is required per task (no text-only video).
 - **4–60s · 480p / 720p / 1080p / 2K · Synced Audio:** Explicit 7 aspect ratios (`16:9`, `9:16`, `1:1`, `4:3`, `3:4`, `3:2`, `2:3`) and `generate_audio: true` by default.
-- **5% Off Official List & Auto Refunds:** See live per-second rates on [docs.beatapi.io/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) & [beatapi.io/pricing](https://beatapi.io/pricing). Billed seconds equal `duration + ceil(sum(reference_video_seconds))`; failed or moderated tasks are **100% automatically refunded**.
+- **5% Off Official List & Auto Refunds:** See live per-second rates on [beatapi.io/docs/api-reference/video-api/pixverse-v7](https://beatapi.io/docs/api-reference/video-api/pixverse-v7) & [beatapi.io/pricing](https://beatapi.io/pricing). Billed seconds equal `duration + ceil(sum(reference_video_seconds))`; failed or moderated tasks are **100% automatically refunded**.
 
 ## Option 1 — Zero-Install Native HTTP Workflow (Works on n8n Cloud)
 
